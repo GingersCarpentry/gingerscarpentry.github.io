@@ -1,11 +1,7 @@
 @import url(fontawesome-all.min.css);
 @import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,300italic,600,600italic");
 
-/*
-	Forty by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-*/
+
 
 html, body, div, span, applet, object,
 iframe, h1, h2, h3, h4, h5, h6, p, blockquote,
@@ -3950,3 +3946,69 @@ input, select, textarea {
 			opacity: 1;
 			visibility: visible;
 		}
+
+		#banner h1 {
+    font-size: 2em;
+}
+
+.custom-book-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 18px 40px;
+    background: transparent;
+    color: #ffffff !important;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.custom-book-button span {
+    font-size: 24px;
+    line-height: 1;
+}
+
+.custom-book-button:hover {
+    background: #b65a2a;
+    color: #ffffff !important;
+    border-color: #b65a2a;
+    transform: translateY(-3px);
+    opacity: 1;
+}
+
+
+
+@media screen and (min-width: 981px) {
+    #banner h1 {
+        margin-top: 80px;
+    }
+
+    #banner .custom-book-button {
+        margin-top: 60px;
+    }
+}
+
+.header-logo {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+#header.hide-logo .header-logo {
+    opacity: 0;
+    visibility: hidden;
+}
+
+#footer .copyright,
+#footer .copyright li,
+#footer .copyright a {
+    color: #ffffff !important;
+}
